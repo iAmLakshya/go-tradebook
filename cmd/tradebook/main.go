@@ -7,9 +7,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/iAmLakshya/tradebook/internal/backtest"
-	"github.com/iAmLakshya/tradebook/internal/oanda"
-	"github.com/iAmLakshya/tradebook/internal/strategy"
+	"github.com/iAmLakshya/go-tradebook/internal/backtest"
+	"github.com/iAmLakshya/go-tradebook/internal/oanda"
+	"github.com/iAmLakshya/go-tradebook/internal/strategy"
 )
 
 func main() {

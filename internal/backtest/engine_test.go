@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/iAmLakshya/tradebook/internal/account"
-	"github.com/iAmLakshya/tradebook/internal/types"
+	"github.com/iAmLakshya/go-tradebook/internal/account"
+	"github.com/iAmLakshya/go-tradebook/internal/types"
 	"github.com/stretchr/testify/assert"
 )
 

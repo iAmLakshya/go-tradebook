@@ -3,9 +3,9 @@ package strategy
 import (
 	"log/slog"
 
-	"github.com/iAmLakshya/tradebook/internal/account"
-	"github.com/iAmLakshya/tradebook/internal/oanda"
-	"github.com/iAmLakshya/tradebook/internal/types"
+	"github.com/iAmLakshya/go-tradebook/internal/account"
+	"github.com/iAmLakshya/go-tradebook/internal/oanda"
+	"github.com/iAmLakshya/go-tradebook/internal/types"
 )
 
 type Base struct {

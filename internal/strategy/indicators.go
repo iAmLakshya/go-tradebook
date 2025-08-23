@@ -4,8 +4,8 @@ import (
 	"log/slog"
 	"math"
 
-	"github.com/iAmLakshya/tradebook/internal/logging"
-	"github.com/iAmLakshya/tradebook/internal/types"
+	"github.com/iAmLakshya/go-tradebook/internal/logging"
+	"github.com/iAmLakshya/go-tradebook/internal/types"
 )
 
 var (

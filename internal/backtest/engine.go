@@ -3,9 +3,9 @@ package backtest
 import (
 	"log/slog"
 
-	"github.com/iAmLakshya/tradebook/internal/account"
-	"github.com/iAmLakshya/tradebook/internal/strategy"
-	"github.com/iAmLakshya/tradebook/internal/types"
+	"github.com/iAmLakshya/go-tradebook/internal/account"
+	"github.com/iAmLakshya/go-tradebook/internal/strategy"
+	"github.com/iAmLakshya/go-tradebook/internal/types"
 )
 
 const (

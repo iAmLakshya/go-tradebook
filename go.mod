@@ -1,4 +1,4 @@
-module github.com/iAmLakshya/tradebook
+module github.com/iAmLakshya/go-tradebook
 
 go 1.23.3
 

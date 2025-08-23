@@ -2,7 +2,7 @@ package tradingview
 
 import (
 	"fmt"
-	"github.com/iAmLakshya/tradebook/internal/account"
+	"github.com/iAmLakshya/go-tradebook/internal/account"
 	"log/slog"
 	"os"
 	"strings"

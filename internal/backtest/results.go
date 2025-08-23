@@ -1,6 +1,6 @@
 package backtest
 
-import "github.com/iAmLakshya/tradebook/internal/account"
+import "github.com/iAmLakshya/go-tradebook/internal/account"
 
 type Results struct {
 	InitialBalance float64

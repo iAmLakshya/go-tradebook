@@ -5,7 +5,7 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/iAmLakshya/tradebook/internal/types"
+	"github.com/iAmLakshya/go-tradebook/internal/types"
 )
 
 const (
